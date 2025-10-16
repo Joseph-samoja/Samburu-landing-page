@@ -1,0 +1,208 @@
+/* === Global Styles === */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #fff;
+  color: #333;
+}
+
+h1, h2, h3 {
+  color: #b30000; /* Samburu Red */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* === Header === */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000;
+  color: white;
+  padding: 10px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #00aaff; /* Blue tone */
+}
+
+/* === Hero Section === */
+.hero {
+  background: url('../images/samburu-panorama.jpg') no-repeat center center/cover;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.6);
+  padding: 50px;
+  border-radius: 12px;
+  text-align: center;
+  color: #fff;
+}
+
+.hero h2 {
+  font-size: 2.8em;
+  margin-bottom: 10px;
+}
+
+.hero-buttons .btn {
+  background: #b30000;
+  color: white;
+  padding: 12px 25px;
+  margin: 10px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.hero-buttons .btn:hover {
+  background: #fff;
+  color: #b30000;
+}
+
+.btn.secondary {
+  background: #00aaff;
+}
+
+/* === Leadership Section === */
+.leadership {
+  padding: 60px 40px;
+  background-color: #f5f5f5;
+  text-align: center;
+}
+
+.leaders {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.leader-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.leader-card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* === Services Section === */
+.services {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.service-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: #fff;
+  padding: 20px;
+  border-left: 6px solid #b30000;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* === Projects Section === */
+.projects {
+  padding: 60px 40px;
+  background: #eaf0f2;
+  text-align: center;
+}
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.project-card {
+  background: white;
+  width: 250px;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* === Footer Section === */
+.footer {
+  background: #000;
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer h3 {
+  color: #00aaff;
+}
+
+.footer .map img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  font-display: flex;
+  justify-content: right;
+}
+
+.footer a {
+  color: #fff;
+}
+
+.footer a:hover {
+  color: #00aaff;
+}
+
+footer p {
+  width: 50%;
+  text-align: center;
+  margin-top: 20px;
+  color: #ccc;
+  font-size: 0.9em;
+}
